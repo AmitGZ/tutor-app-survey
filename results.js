@@ -103,13 +103,11 @@
   }
 
   function filtered() {
-    var responses = data.responses.filter(function (r) {
-      return (filter.role === "all" || r.role === filter.role) && (filter.lang === "all" || r.lang === filter.lang);
-    });
+    var keep = function (r) { return (filter.role === "all" || r.role === filter.role) && (filter.lang === "all" || r.lang === filter.lang); };
+    var names = data.names.filter(keep);
     var ids = {};
-    responses.forEach(function (r) { ids[r.id] = true; });
-    var duels = data.duels.filter(function (d) { return ids[d.id]; });
-    return { responses: responses, duels: duels };
+    names.forEach(function (r) { ids[r.id] = true; });
+    return { responses: data.responses.filter(keep), names: names, duels: data.duels.filter(function (d) { return ids[d.id]; }) };
   }
 
   function renderNames(f) {
@@ -125,7 +123,7 @@
       stats[d.picked].won++; stats[d.picked].decided++; stats[loser].decided++;
       games.push({ w: d.picked, l: loser });
     });
-    f.responses.forEach(function (r) { if (stats[r.hardest]) stats[r.hardest].hard++; });
+    f.names.forEach(function (r) { if (stats[r.hardest]) stats[r.hardest].hard++; });
     var bt = bradleyTerry(ids, games);
     var rows = ids.map(function (id) {
       var s = stats[id], n = nameOf(id);
@@ -146,13 +144,13 @@
 
     var hardRows = ids.map(function (id) {
       var n = nameOf(id), c = stats[id].hard;
-      return { label: nameLabel(id), value: c, valueText: String(c), tip: c + " of " + f.responses.length + " people (" + pct(c, f.responses.length) + "%) found " + n.latin + " hardest to say." };
+      return { label: nameLabel(id), value: c, valueText: String(c), tip: c + " of " + f.names.length + " people (" + pct(c, f.names.length) + "%) found " + n.latin + " hardest to say." };
     }).filter(function (r) { return r.value > 0; }).sort(function (a, b) { return b.value - a.value; });
-    var easy = f.responses.filter(function (r) { return r.hardest === "none"; }).length;
+    var easy = f.names.filter(function (r) { return r.hardest === "none"; }).length;
     var hb = $("hardest");
     hb.innerHTML = "";
     hb.appendChild(barTable(hardRows));
-    if (f.responses.length) hb.appendChild(el("p", { class: "note", text: "“They're all easy”: " + easy + " of " + f.responses.length + "." }));
+    if (f.names.length) hb.appendChild(el("p", { class: "note", text: "“They're all easy”: " + easy + " of " + f.names.length + "." }));
   }
 
   function renderQuestions(f) {
@@ -190,10 +188,10 @@
   }
 
   function renderTexts(f) {
-    [["ideas", "nameIdea"], ["suggestions", "suggestion"]].forEach(function (p) {
+    [["ideas", "nameIdea", f.names], ["suggestions", "suggestion", f.responses]].forEach(function (p) {
       var ul = $(p[0]);
       ul.innerHTML = "";
-      var items = f.responses.filter(function (r) { return String(r[p[1]] || "").trim(); });
+      var items = p[2].filter(function (r) { return String(r[p[1]] || "").trim(); });
       if (!items.length) { ul.appendChild(el("li", { class: "empty", text: "None yet." })); return; }
       items.slice().reverse().forEach(function (r) {
         var who = (D.T.en.roles[r.role] || r.role || "").replace(/^I'm an? /, "");
@@ -223,7 +221,8 @@
     var f = filtered();
     var all = data.responses;
     var last = all.length ? String(all[all.length - 1].received).replace("T", " ").slice(0, 16) : "";
-    $("summary").textContent = all.length + " people answered" + (last ? " · last answer " + last + " UTC" : "") + (f.responses.length !== all.length ? " · showing " + f.responses.length : "");
+    $("summary").textContent = all.length + " people answered the questions, " + data.names.length + " of them also helped with the names" +
+      (last ? " · last answer " + last + " UTC" : "") + (f.responses.length !== all.length ? " · showing " + f.responses.length + " and " + f.names.length : "");
     renderFilters();
     renderNames(f);
     renderQuestions(f);
@@ -241,7 +240,7 @@
       .then(function (res) {
         if (!res.ok) throw new Error(res.error === "key" ? "That key is not right." : "The sheet answered with an error.");
         try { localStorage.setItem(KEY_STORE, key); } catch (e) { /* private mode */ }
-        data = { responses: res.responses || [], duels: res.duels || [] };
+        data = { responses: res.responses || [], names: res.names || [], duels: res.duels || [] };
         $("keyForm").hidden = true;
         $("results").hidden = false;
         renderAll();

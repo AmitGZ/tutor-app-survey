@@ -1,18 +1,21 @@
 /* The names, questions and texts of the survey: shared by the survey (app.js) and its results page (results.js). */
 window.SURVEY_DATA = {
-  // The names in the test. `he` is how the name is written or said in Hebrew, `latin` in English.
+  // The names in the test: one name everywhere, written in English, with how it is written in Hebrew.
   NAMES: [
-    { id: "studly", latin: "Studly", he: "סטאדלי", origin: "en" },
-    { id: "owlbook", latin: "OwlBook", he: "אאולבוק", origin: "en" },
-    { id: "classpal", latin: "ClassPal", he: "קלאספאל", origin: "en" },
-    { id: "teachtrack", latin: "TeachTrack", he: "טיץ׳טראק", origin: "en" },
-    { id: "chalkly", latin: "Chalkly", he: "צ׳וקלי", origin: "en" },
-    { id: "shiuron", latin: "Shiuron", he: "שיעורון", origin: "he" },
-    { id: "kitali", latin: "Kitali", he: "כיתה־לי", origin: "he" },
-    { id: "shiurbox", latin: "ShiurBox", he: "שיעור־בוקס", origin: "he" },
-    { id: "yomanit", latin: "Yomanit", he: "יומנית", origin: "he" }
+    { id: "studly", latin: "Studly", he: "סטאדלי" },
+    { id: "klasso", latin: "Klasso", he: "קלאסו" },
+    { id: "lerno", latin: "Lerno", he: "לרנו" },
+    { id: "nerdlo", latin: "Nerdlo", he: "נרדלו" },
+    { id: "teacho", latin: "Teacho", he: "טיצ׳ו" },
+    { id: "lessonade", latin: "Lessonade", he: "לסונייד" },
+    { id: "lessondash", latin: "LessonDash", he: "לסון־דאש" },
+    { id: "lessonjam", latin: "LessonJam", he: "לסון־ג׳אם" },
+    { id: "teachbee", latin: "TeachBee", he: "טיץ׳־בי" },
+    { id: "lessonfox", latin: "LessonFox", he: "לסון־פוקס" },
+    { id: "lessonaut", latin: "Lessonaut", he: "לסונאוט" },
+    { id: "lessonleap", latin: "LessonLeap", he: "לסון־ליפ" }
   ],
-  DUELS: 6,
+  DUELS: 8,
 
   // Questions for each role. Answers are saved as these codes, the same in both languages.
   QUESTIONS: {
@@ -41,8 +44,8 @@ window.SURVEY_DATA = {
       dir: "rtl",
       back: "חזרה",
       next: "הבא",
-      introTitle: "עזרו לנו לבחור שם",
-      introText: "אנחנו בונים אפליקציה למורים פרטיים ולתלמידים שלהם: שיעורים, לוח זמנים, שיעורי בית ותשלומים, הכול במקום אחד.",
+      introTitle: "עזרו לנו לבנות את האפליקציה הנכונה",
+      introText: "אנחנו בונים אפליקציה למורים פרטיים ולתלמידים שלהם: שיעורים, לוח זמנים, שיעורי בית ותשלומים, הכול במקום אחד. כמה שאלות קצרות, ותעזרו לנו להבין מה באמת חסר.",
       introMeta: "2 דקות · אנונימי",
       start: "בואו נתחיל",
       roleTitle: "מי אתם?",
@@ -72,7 +75,14 @@ window.SURVEY_DATA = {
         }
       },
       finalTitle: "כמעט סיימנו",
+      offerTitle: "תודה! רוצים לעזור עוד דקה?",
+      offerAgainTitle: "כבר עניתם על השאלות. תודה!",
+      offerText: "אנחנו מתלבטים על השם של האפליקציה, ובקרוב גם על העיצוב. רק לבחור בין זוגות, לפי התחושה.",
+      offerYes: "כן, בכיף",
+      offerNo: "לא תודה, סיימתי",
+      namesFinalTitle: "ועוד דבר קטן",
       nameIdea: "יש לכם רעיון לשם? (לא חובה)",
+      designContact: "כשהעיצובים יהיו מוכנים, אפשר לשלוח לכם קישור להצבעה? טלפון או מייל (לא חובה)",
       suggestion: "מה עוד הייתם רוצים באפליקציה כזו? רעיונות, בקשות, הכול הולך. (לא חובה)",
       contact: "רוצים לנסות אותה ראשונים? טלפון או מייל (לא חובה)",
       privacy: "התשובות אנונימיות. פרטי קשר נשמרים רק אם כתבתם אותם, ורק כדי לחזור אליכם.",
@@ -86,14 +96,14 @@ window.SURVEY_DATA = {
       shareWhatsapp: "שיתוף בוואטסאפ",
       copyLink: "העתקת הקישור",
       copied: "הקישור הועתק",
-      shareText: "עזרו לבחור שם לאפליקציה חדשה למורים פרטיים. 2 דקות:"
+      shareText: "סקר של 2 דקות על אפליקציה חדשה למורים פרטיים ולתלמידים:"
     },
     en: {
       dir: "ltr",
       back: "Back",
       next: "Next",
-      introTitle: "Help us pick a name",
-      introText: "We're building an app for private tutors and their students: lessons, schedule, homework and payments, all in one place.",
+      introTitle: "Help us build the right app",
+      introText: "We're building an app for private tutors and their students: lessons, schedule, homework and payments, all in one place. A few quick questions help us see what's really missing.",
       introMeta: "2 minutes · anonymous",
       start: "Let's go",
       roleTitle: "Who are you?",
@@ -123,7 +133,14 @@ window.SURVEY_DATA = {
         }
       },
       finalTitle: "Almost done",
+      offerTitle: "Thanks! One more minute?",
+      offerAgainTitle: "You've already answered the questions. Thanks!",
+      offerText: "We're deciding on the app's name, and soon its design. Just pick between pairs, by gut.",
+      offerYes: "Sure, I'll help",
+      offerNo: "No thanks, I'm done",
+      namesFinalTitle: "One last thing",
       nameIdea: "Got a name idea? (optional)",
+      designContact: "When the design options are ready, can we send you a link to vote? Phone or email (optional)",
       suggestion: "What else would you want in an app like this? Ideas, wishes, anything. (optional)",
       contact: "Want to try it first? Phone or email (optional)",
       privacy: "Answers are anonymous. Contact details are kept only if you write them, and only to get back to you.",
@@ -137,7 +154,7 @@ window.SURVEY_DATA = {
       shareWhatsapp: "Share on WhatsApp",
       copyLink: "Copy the link",
       copied: "Link copied",
-      shareText: "Help pick a name for a new app for private tutors. 2 minutes:"
+      shareText: "A 2-minute survey about a new app for private tutors and students:"
     }
   }
 };
