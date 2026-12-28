@@ -1,0 +1,41 @@
+.wide { max-width: 860px; margin: 0 auto; padding: 32px 20px 60px; }
+.results h1 { margin-top: 8px; }
+.key-form { max-width: 360px; }
+section { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px 18px; margin: 0 0 18px; }
+h2 { font-size: 19px; margin: 0 0 4px; }
+.note { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+code { font-size: 13px; background: var(--accent-soft); padding: 1px 5px; border-radius: 6px; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 18px; }
+.seg { display: inline-flex; background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.seg button { border: 0; background: transparent; padding: 6px 12px; border-radius: 999px; font-size: 14px; cursor: pointer; color: var(--muted); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); }
+
+table.bars { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+table.bars th { text-align: start; font-weight: 500; color: var(--muted); font-size: 13px; padding: 0 8px 6px 0; }
+table.bars td { padding: 5px 8px 5px 0; vertical-align: middle; }
+table.bars td.label { width: 38%; }
+table.bars td.num { text-align: end; white-space: nowrap; width: 1%; color: var(--muted); font-size: 14px; }
+table.bars tr.row { cursor: default; }
+table.bars tr.row:hover td, table.bars tr.row:focus td { background: var(--accent-soft); }
+table.bars tr.row:focus { outline: none; }
+.name { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.he { color: var(--muted); }
+.track { display: flex; align-items: center; gap: 8px; }
+.bar { height: 14px; background: var(--accent); border-radius: 0 4px 4px 0; }
+.bar.zero { display: none; }
+.tip { font-size: 14px; white-space: nowrap; }
+.empty { color: var(--muted); font-size: 15px; margin: 4px 0; }
+.current { color: var(--muted); font-size: 13px; }
+
+.texts { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.texts li { padding: 10px 14px; border-radius: 12px; background: var(--bg); unicode-bidi: plaintext; }
+.texts li small { display: block; color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+.tooltip {
+  position: fixed; z-index: 10; pointer-events: none; max-width: 280px;
+  background: var(--ink); color: var(--bg); font-size: 13px; line-height: 1.4;
+  padding: 8px 10px; border-radius: 10px;
+}
+h3.q { font-size: 15px; font-weight: 500; margin: 18px 0 8px; }
+section h3.q:first-of-type { margin-top: 10px; }

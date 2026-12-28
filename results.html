@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Survey results</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="results.css">
+</head>
+<body class="results">
+  <main class="wide">
+    <h1>Survey results</h1>
+    <p class="sub" id="summary">Enter the results key to see the answers.</p>
+
+    <form id="keyForm" class="key-form">
+      <label class="field"><span>Results key</span><input type="text" id="key" autocomplete="off" spellcheck="false"></label>
+      <button class="primary" type="submit">Show results</button>
+      <p class="error" id="keyError" role="alert"></p>
+    </form>
+
+    <div id="results" hidden>
+      <div class="filters" role="group" aria-label="Filters">
+        <div class="seg" id="roleFilter" role="group" aria-label="Who answered"></div>
+        <div class="seg" id="langFilter" role="group" aria-label="Survey language"></div>
+        <button class="link" type="button" id="refresh">Refresh</button>
+      </div>
+      <section>
+        <h2>Names</h2>
+        <p class="note">Strength comes from the head-to-head picks (a Bradley–Terry score; 100 is the strongest name). “Won” counts only pairs where someone picked a name.</p>
+        <div id="names"></div>
+      </section>
+      <section>
+        <h2>Hardest to say</h2>
+        <div id="hardest"></div>
+      </section>
+      <div id="questions"></div>
+      <section>
+        <h2>Where people came from</h2>
+        <p class="note">From <code>?ref=</code> in the link they opened, for example <code>?ref=fb-tutors</code>.</p>
+        <div id="refs"></div>
+      </section>
+      <section>
+        <h2>Name ideas</h2>
+        <ul class="texts" id="ideas"></ul>
+      </section>
+      <section>
+        <h2>Suggestions</h2>
+        <ul class="texts" id="suggestions"></ul>
+      </section>
+    </div>
+  </main>
+  <div class="tooltip" id="tooltip" role="tooltip" hidden></div>
+  <script src="config.js"></script>
+  <script src="survey-data.js"></script>
+  <script src="results.js"></script>
+</body>
+</html>
