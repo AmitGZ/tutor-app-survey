@@ -158,6 +158,11 @@
   function renderIntro() {
     app.appendChild(el("div", { class: "hero", "aria-hidden": "true" }, [el("span"), el("span"), el("span")]));
     heading(t().introTitle, t().introText).forEach(function (n) { app.appendChild(n); });
+    // The app is not out yet, so a few plain lines say what it will be.
+    app.appendChild(el("div", { class: "idea" }, [
+      el("p", { class: "idea-title", text: t().introListTitle }),
+      el("ul", {}, t().introList.map(function (s) { return el("li", { text: s }); }))
+    ]));
     app.appendChild(el("p", { class: "meta", text: t().introMeta }));
     app.appendChild(el("button", { class: "primary", type: "button", text: t().start, onclick: function () { go(1); } }));
   }

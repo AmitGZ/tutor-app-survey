@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "description": "Logo marks built from circles. Run: npm install && node build.js . (writes the SVG files and logos.json here)",
+  "dependencies": { "paper": "0.12.18" }
+}
