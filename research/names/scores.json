@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "tutorino",
+  "latin": "Tutorino",
+  "he": "טוטורינו",
+  "kind": "new",
+  "say": 4,
+  "hear": 4.38,
+  "listens": [
+   1.0,
+   1.0,
+   0.5,
+   1.0
+  ],
+  "meaning": 5,
+  "character": 5,
+  "free": 4,
+  "total": 4.47,
+  "heard": {
+   "us": "Tutorino",
+   "uk": "Tutorino",
+   "he_voice_en": "TUTERINO",
+   "he_voice_he": "טוטורינו"
+  }
+ },
+ {
+  "id": "mori",
+  "latin": "Mori",
+  "he": "מורי",
+  "kind": "new",
+  "say": 5,
+  "hear": 5.0,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 2,
+  "total": 4.15,
+  "heard": {
+   "us": "Mori",
+   "uk": "Mori",
+   "he_voice_en": "mori",
+   "he_voice_he": "מורי"
+  }
+ },
+ {
+  "id": "lerno",
+  "latin": "Lerno",
+  "he": "לרנו",
+  "kind": "kept",
+  "say": 5,
+  "hear": 4.38,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   0.5
+  ],
+  "meaning": 5,
+  "character": 3,
+  "free": 3,
+  "total": 4.08,
+  "heard": {
+   "us": "Lerno",
+   "uk": "Lerno",
+   "he_voice_en": "LERNO",
+   "he_voice_he": "רנו"
+  }
+ },
+ {
+  "id": "lessonfox",
+  "latin": "LessonFox",
+  "he": "לסון־פוקס",
+  "kind": "kept",
+  "say": 4,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 4,
+  "total": 4.03,
+  "heard": {
+   "us": "LessonFox",
+   "uk": "LessonFox",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסון פוקס"
+  }
+ },
+ {
+  "id": "lerni",
+  "latin": "Lerni",
+  "he": "לרני",
+  "kind": "new",
+  "say": 5,
+  "hear": 3.75,
+  "listens": [
+   1.0,
+   0.5,
+   1.0,
+   0.5
+  ],
+  "meaning": 5,
+  "character": 3,
+  "free": 3,
+  "total": 3.95,
+  "heard": {
+   "us": "Lerni",
+   "uk": "Lerny",
+   "he_voice_en": "LERNI",
+   "he_voice_he": "לירני"
+  }
+ },
+ {
+  "id": "lessonpop",
+  "latin": "LessonPop",
+  "he": "לסון־פופ",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   0.5,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 4,
+  "total": 3.87,
+  "heard": {
+   "us": "LessonPop",
+   "uk": "LessonPok",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסון פופ"
+  }
+ },
+ {
+  "id": "kito",
+  "latin": "Kito",
+  "he": "קיטו",
+  "kind": "new",
+  "say": 5,
+  "hear": 3.33,
+  "listens": [
+   0.5,
+   0.5,
+   null,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 4,
+  "free": 3,
+  "total": 3.82,
+  "heard": {
+   "us": "Keto",
+   "uk": "Keto",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "קיטו"
+  }
+ },
+ {
+  "id": "nerdo",
+  "latin": "Nerdo",
+  "he": "נרדו",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.75,
+  "listens": [
+   0.5,
+   0.5,
+   1.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 3,
+  "total": 3.8,
+  "heard": {
+   "us": "Nerddo",
+   "uk": "Nerddo",
+   "he_voice_en": "nerdo",
+   "he_voice_he": "נרדו"
+  }
+ },
+ {
+  "id": "klasso",
+  "latin": "Klasso",
+  "he": "קלאסו",
+  "kind": "kept",
+  "say": 4,
+  "hear": 2.5,
+  "listens": [
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 4,
+  "total": 3.7,
+  "heard": {
+   "us": "Classo",
+   "uk": "Classo",
+   "he_voice_en": "KLASO",
+   "he_voice_he": "קלסו"
+  }
+ },
+ {
+  "id": "teachbee",
+  "latin": "TeachBee",
+  "he": "טיץ׳־בי",
+  "kind": "kept",
+  "say": 4,
+  "hear": 1.67,
+  "listens": [
+   1.0,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 5,
+  "character": 4,
+  "free": 4,
+  "total": 3.68,
+  "heard": {
+   "us": "TeachBee",
+   "uk": "TeachB",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תתשווה"
+  }
+ },
+ {
+  "id": "smarto",
+  "latin": "Smarto",
+  "he": "סמארטו",
+  "kind": "new",
+  "say": 4,
+  "hear": 4.38,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 3.67,
+  "heard": {
+   "us": "SMARTO",
+   "uk": "SMARTO",
+   "he_voice_en": "S MARTO",
+   "he_voice_he": "סמרתו"
+  }
+ },
+ {
+  "id": "teachpeach",
+  "latin": "TeachPeach",
+  "he": "טיץ׳־פיץ׳",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.67,
+  "listens": [
+   1.0,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 5,
+  "free": 3,
+  "total": 3.63,
+  "heard": {
+   "us": "TeachPeach",
+   "uk": "TeachPage",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תתפיץ"
+  }
+ },
+ {
+  "id": "lessonjam",
+  "latin": "LessonJam",
+  "he": "לסון־ג׳אם",
+  "kind": "kept",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 4,
+  "total": 3.62,
+  "heard": {
+   "us": "lesson jam",
+   "uk": "lesson jam",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסון ג'ם"
+  }
+ },
+ {
+  "id": "tutorpop",
+  "latin": "TutorPop",
+  "he": "טוטור־פופ",
+  "kind": "new",
+  "say": 4,
+  "hear": 2.5,
+  "listens": [
+   1.0,
+   0.5,
+   0.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 3,
+  "total": 3.55,
+  "heard": {
+   "us": "TutorPop",
+   "uk": "Tutopop",
+   "he_voice_en": "",
+   "he_voice_he": "טוטור פופ"
+  }
+ },
+ {
+  "id": "lessonpad",
+  "latin": "LessonPad",
+  "he": "לסון־פד",
+  "kind": "new",
+  "say": 4,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 3,
+  "total": 3.53,
+  "heard": {
+   "us": "lesson pad",
+   "uk": "lesson pad",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסון פד"
+  }
+ },
+ {
+  "id": "tutti",
+  "latin": "Tutti",
+  "he": "טוטי",
+  "kind": "new",
+  "say": 5,
+  "hear": 2.5,
+  "listens": [
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 4,
+  "free": 2,
+  "total": 3.5,
+  "heard": {
+   "us": "2D",
+   "uk": "Tutti",
+   "he_voice_en": "TATI",
+   "he_voice_he": "טוטי"
+  }
+ },
+ {
+  "id": "lessa",
+  "latin": "Lessa",
+  "he": "לסה",
+  "kind": "new",
+  "say": 5,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   0.0,
+   null,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 2,
+  "free": 4,
+  "total": 3.47,
+  "heard": {
+   "us": "LESSA",
+   "uk": "Lesser",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסה"
+  }
+ },
+ {
+  "id": "tutu",
+  "latin": "Tutu",
+  "he": "טוטו",
+  "kind": "new",
+  "say": 5,
+  "hear": 5.0,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "meaning": 2,
+  "character": 3,
+  "free": 1,
+  "total": 3.45,
+  "heard": {
+   "us": "tutu",
+   "uk": "tutu",
+   "he_voice_en": "TUTU",
+   "he_voice_he": "תותו"
+  }
+ },
+ {
+  "id": "booknook",
+  "latin": "BookNook",
+  "he": "בוק־נוק",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   0.5,
+   null,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 4,
+  "free": 2,
+  "total": 3.42,
+  "heard": {
+   "us": "Book Nook",
+   "uk": "Bookmook",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "בוקנוק"
+  }
+ },
+ {
+  "id": "kitabo",
+  "latin": "Kitabo",
+  "he": "כיתבו",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.75,
+  "listens": [
+   0.5,
+   1.0,
+   1.0,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 3.4,
+  "heard": {
+   "us": "Kitapo",
+   "uk": "Kitabo",
+   "he_voice_en": "kitabo",
+   "he_voice_he": "קייטבו"
+  }
+ },
+ {
+  "id": "studly",
+  "latin": "Studly",
+  "he": "סטאדלי",
+  "kind": "current",
+  "say": 2,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 3,
+  "total": 3.38,
+  "heard": {
+   "us": "Studly",
+   "uk": "Studly",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "סתדלי"
+  }
+ },
+ {
+  "id": "tutortot",
+  "latin": "TutorTot",
+  "he": "טוטור־טוט",
+  "kind": "new",
+  "say": 3,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 4,
+  "total": 3.38,
+  "heard": {
+   "us": "TutorTot",
+   "uk": "TutorTot",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "טוטור טוט"
+  }
+ },
+ {
+  "id": "nerdlo",
+  "latin": "Nerdlo",
+  "he": "נרדלו",
+  "kind": "kept",
+  "say": 2,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   0.0,
+   0.5,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 4,
+  "total": 3.33,
+  "heard": {
+   "us": "Nerdlo",
+   "uk": "Nudlow",
+   "he_voice_en": "nerd Loh",
+   "he_voice_he": "נרדלו"
+  }
+ },
+ {
+  "id": "lessonade",
+  "latin": "Lessonade",
+  "he": "לסונייד",
+  "kind": "kept",
+  "say": 3,
+  "hear": 0.62,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 5,
+  "character": 5,
+  "free": 3,
+  "total": 3.33,
+  "heard": {
+   "us": "Lesson 8",
+   "uk": "Lesson 8",
+   "he_voice_en": "Lysenade",
+   "he_voice_he": "לסון היד"
+  }
+ },
+ {
+  "id": "lamdo",
+  "latin": "Lamdo",
+  "he": "למדו",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.88,
+  "listens": [
+   0.0,
+   0.5,
+   0.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 4,
+  "total": 3.33,
+  "heard": {
+   "us": "Lambda",
+   "uk": "Lando",
+   "he_voice_en": "lam Doho",
+   "he_voice_he": "למדו"
+  }
+ },
+ {
+  "id": "lessonbell",
+  "latin": "LessonBell",
+  "he": "לסון־בל",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 4,
+  "total": 3.33,
+  "heard": {
+   "us": "lesson bell",
+   "uk": "lesson bell",
+   "he_voice_en": "LISANBEL",
+   "he_voice_he": "לסון בל"
+  }
+ },
+ {
+  "id": "tutorpad",
+  "latin": "TutorPad",
+  "he": "טוטור־פד",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.75,
+  "listens": [
+   1.0,
+   1.0,
+   0.5,
+   0.5
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 2,
+  "total": 3.3,
+  "heard": {
+   "us": "TutorPad",
+   "uk": "TutorPad",
+   "he_voice_en": "TUTORPED",
+   "he_voice_he": "טוטורפד"
+  }
+ },
+ {
+  "id": "teachtap",
+  "latin": "TeachTap",
+  "he": "טיץ׳־טאפ",
+  "kind": "new",
+  "say": 4,
+  "hear": 2.5,
+  "listens": [
+   1.0,
+   0.5,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 3.3,
+  "heard": {
+   "us": "TeachTap",
+   "uk": "TeachTac",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תתשתאף"
+  }
+ },
+ {
+  "id": "yallalearn",
+  "latin": "YallaLearn",
+  "he": "יאללה־לרן",
+  "kind": "new",
+  "say": 3,
+  "hear": 2.5,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 3,
+  "total": 3.3,
+  "heard": {
+   "us": "Yalla Learn",
+   "uk": "Yalla Learn",
+   "he_voice_en": "YALILERN",
+   "he_voice_he": "י עלי ללרן"
+  }
+ },
+ {
+  "id": "lessonly",
+  "latin": "Lessonly",
+  "he": "לסונלי",
+  "kind": "new",
+  "say": 4,
+  "hear": 5.0,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   1.0
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 0,
+  "total": 3.25,
+  "heard": {
+   "us": "Lessonly",
+   "uk": "Lessonly",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסונלי"
+  }
+ },
+ {
+  "id": "teacho",
+  "latin": "Teacho",
+  "he": "טיצ׳ו",
+  "kind": "kept",
+  "say": 3,
+  "hear": 1.88,
+  "listens": [
+   0.0,
+   0.5,
+   0.0,
+   1.0
+  ],
+  "meaning": 5,
+  "character": 3,
+  "free": 4,
+  "total": 3.23,
+  "heard": {
+   "us": "Tcho",
+   "uk": "Techo",
+   "he_voice_en": "titshoo",
+   "he_voice_he": "טיצ'ו"
+  }
+ },
+ {
+  "id": "lessy",
+  "latin": "Lessy",
+  "he": "לסי",
+  "kind": "new",
+  "say": 5,
+  "hear": 1.67,
+  "listens": [
+   0.0,
+   0.0,
+   null,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 3.23,
+  "heard": {
+   "us": "Lessee",
+   "uk": "Lessee",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסי"
+  }
+ },
+ {
+  "id": "classbell",
+  "latin": "ClassBell",
+  "he": "קלאס־בל",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 3,
+  "total": 3.22,
+  "heard": {
+   "us": "Class Bell",
+   "uk": "Class Bell",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "קלסבל"
+  }
+ },
+ {
+  "id": "teachino",
+  "latin": "Teachino",
+  "he": "טיצ׳ינו",
+  "kind": "new",
+  "say": 3,
+  "hear": 2.5,
+  "listens": [
+   0.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 4,
+  "total": 3.2,
+  "heard": {
+   "us": "Tichino",
+   "uk": "teach-in-o",
+   "he_voice_en": "titshino",
+   "he_voice_he": "תיצינו"
+  }
+ },
+ {
+  "id": "studi",
+  "latin": "Studi",
+  "he": "סטודי",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   0.5,
+   0.0,
+   1.0
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 2,
+  "total": 3.17,
+  "heard": {
+   "us": "Studi",
+   "uk": "Studio",
+   "he_voice_en": "the studio",
+   "he_voice_he": "סטודי"
+  }
+ },
+ {
+  "id": "skuli",
+  "latin": "Skuli",
+  "he": "סקולי",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.88,
+  "listens": [
+   0.5,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 3.17,
+  "heard": {
+   "us": "Sculi",
+   "uk": "Skilly",
+   "he_voice_en": "me",
+   "he_voice_he": "סקולי"
+  }
+ },
+ {
+  "id": "brainbox",
+  "latin": "BrainBox",
+  "he": "בריין־בוקס",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.0
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 2,
+  "total": 3.17,
+  "heard": {
+   "us": "BrainBox",
+   "uk": "Brainbox",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "בריאן בוקס"
+  }
+ },
+ {
+  "id": "brighbell",
+  "latin": "BrightBell",
+  "he": "ברייט־בל",
+  "kind": "new",
+  "say": 3,
+  "hear": 3.75,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 3.15,
+  "heard": {
+   "us": "Bright Bell",
+   "uk": "BrightBell",
+   "he_voice_en": "BrightBell",
+   "he_voice_he": "ברקבל"
+  }
+ },
+ {
+  "id": "tutorbell",
+  "latin": "TutorBell",
+  "he": "טוטור־בל",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.67,
+  "listens": [
+   0.5,
+   0.0,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 3.13,
+  "heard": {
+   "us": "Tudor Bell",
+   "uk": "Tutabelle",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "טוטורבל"
+  }
+ },
+ {
+  "id": "quillo",
+  "latin": "Quillo",
+  "he": "קווילו",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.88,
+  "listens": [
+   1.0,
+   0.5,
+   0.0,
+   0.0
+  ],
+  "meaning": 3,
+  "character": 4,
+  "free": 2,
+  "total": 3.12,
+  "heard": {
+   "us": "Quillo",
+   "uk": "Quillow",
+   "he_voice_en": "KWI LOHU",
+   "he_voice_he": "קבילו"
+  }
+ },
+ {
+  "id": "genio",
+  "latin": "Genio",
+  "he": "ג׳ניו",
+  "kind": "new",
+  "say": 4,
+  "hear": 2.5,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 4,
+  "free": 0,
+  "total": 3.1,
+  "heard": {
+   "us": "Genio",
+   "uk": "Genio",
+   "he_voice_en": "jiniu",
+   "he_voice_he": "ד'ינב"
+  }
+ },
+ {
+  "id": "bello",
+  "latin": "Bello",
+  "he": "בלו",
+  "kind": "new",
+  "say": 5,
+  "hear": 2.5,
+  "listens": [
+   0.5,
+   0.5,
+   0.0,
+   1.0
+  ],
+  "meaning": 2,
+  "character": 3,
+  "free": 2,
+  "total": 3.1,
+  "heard": {
+   "us": "Bellow",
+   "uk": "Bellow",
+   "he_voice_en": "BELOHO",
+   "he_voice_he": "בלו"
+  }
+ },
+ {
+  "id": "pupi",
+  "latin": "Pupo",
+  "he": "פופו",
+  "kind": "new",
+  "say": 4,
+  "hear": 5.0,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   1.0
+  ],
+  "meaning": 1,
+  "character": 2,
+  "free": 3,
+  "total": 3.1,
+  "heard": {
+   "us": "Pupo",
+   "uk": "Pupo",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "פופו"
+  }
+ },
+ {
+  "id": "lessondash",
+  "latin": "LessonDash",
+  "he": "לסון־דאש",
+  "kind": "kept",
+  "say": 3,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   1.0,
+   0.5,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 4,
+  "total": 3.08,
+  "heard": {
+   "us": "Lesson Dash",
+   "uk": "lesson-dash",
+   "he_voice_en": "LESSONDUSH",
+   "he_voice_he": "לסון דש"
+  }
+ },
+ {
+  "id": "klassi",
+  "latin": "Klassi",
+  "he": "קלאסי",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.25,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 3.05,
+  "heard": {
+   "us": "Classy",
+   "uk": "Classy",
+   "he_voice_en": "the Classy",
+   "he_voice_he": "קלאסי"
+  }
+ },
+ {
+  "id": "momo",
+  "latin": "Momo",
+  "he": "מומו",
+  "kind": "new",
+  "say": 5,
+  "hear": 3.75,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   1.0
+  ],
+  "meaning": 1,
+  "character": 3,
+  "free": 1,
+  "total": 3.05,
+  "heard": {
+   "us": "Momo",
+   "uk": "Momo",
+   "he_voice_en": "mamu",
+   "he_voice_he": "מומו"
+  }
+ },
+ {
+  "id": "mentora",
+  "latin": "Mentora",
+  "he": "מנטורה",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 2,
+  "total": 3.02,
+  "heard": {
+   "us": "Mentora",
+   "uk": "Mentora",
+   "he_voice_en": "mintore",
+   "he_voice_he": "מינטורה"
+  }
+ },
+ {
+  "id": "tutoria",
+  "latin": "Tutoria",
+  "he": "טוטוריה",
+  "kind": "new",
+  "say": 3,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   0.5,
+   null,
+   1.0
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 1,
+  "total": 2.98,
+  "heard": {
+   "us": "Tutoria",
+   "uk": "Tutorial",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "טוטוריה"
+  }
+ },
+ {
+  "id": "studystar",
+  "latin": "StudyStar",
+  "he": "סטאדי־סטאר",
+  "kind": "new",
+  "say": 3,
+  "hear": 4.17,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 2,
+  "total": 2.98,
+  "heard": {
+   "us": "StudyStar",
+   "uk": "StudyStar",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "סטאדיסטאר"
+  }
+ },
+ {
+  "id": "lessonleap",
+  "latin": "LessonLeap",
+  "he": "לסון־ליפ",
+  "kind": "kept",
+  "say": 3,
+  "hear": 2.5,
+  "listens": [
+   0.0,
+   1.0,
+   null,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 4,
+  "total": 2.95,
+  "heard": {
+   "us": "LessonLeague",
+   "uk": "LessonLeap",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסון ליפ"
+  }
+ },
+ {
+  "id": "tichi",
+  "latin": "Tichi",
+  "he": "טיצ׳י",
+  "kind": "new",
+  "say": 4,
+  "hear": 0.62,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 4,
+  "total": 2.93,
+  "heard": {
+   "us": "TeeChee",
+   "uk": "Titchy",
+   "he_voice_en": "-im-la-tichi",
+   "he_voice_he": "טיג'י"
+  }
+ },
+ {
+  "id": "brainy",
+  "latin": "Brainio",
+  "he": "בריינו",
+  "kind": "new",
+  "say": 3,
+  "hear": 1.88,
+  "listens": [
+   0.5,
+   0.5,
+   0.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 2.92,
+  "heard": {
+   "us": "Braineo",
+   "uk": "Brainiot",
+   "he_voice_en": "briniu",
+   "he_voice_he": "בר ינו"
+  }
+ },
+ {
+  "id": "pencilpal",
+  "latin": "PencilPal",
+  "he": "פנסיל־פאל",
+  "kind": "new",
+  "say": 3,
+  "hear": 1.88,
+  "listens": [
+   0.5,
+   0.0,
+   0.5,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 3,
+  "total": 2.92,
+  "heard": {
+   "us": "PencilPel",
+   "uk": "PencilPowl",
+   "he_voice_en": "Pencilpel",
+   "he_voice_he": "פנסיל פעל"
+  }
+ },
+ {
+  "id": "teachly",
+  "latin": "Teachly",
+  "he": "טיצ׳לי",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.0
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 0,
+  "total": 2.92,
+  "heard": {
+   "us": "Teachly",
+   "uk": "Teachly",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תת שלי"
+  }
+ },
+ {
+  "id": "teachtree",
+  "latin": "TeachTree",
+  "he": "טיץ׳־טרי",
+  "kind": "new",
+  "say": 3,
+  "hear": 2.5,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.0
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 2.9,
+  "heard": {
+   "us": "TeachTree",
+   "uk": "Teach Tree",
+   "he_voice_en": "TIJTRI",
+   "he_voice_he": "תתשתרי"
+  }
+ },
+ {
+  "id": "lessonlab",
+  "latin": "LessonLab",
+  "he": "לסון־לאב",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 1,
+  "total": 2.88,
+  "heard": {
+   "us": "lesson lab",
+   "uk": "Lesson Lab",
+   "he_voice_en": "LISANLAB",
+   "he_voice_he": "לסון לעב"
+  }
+ },
+ {
+  "id": "teachpal",
+  "latin": "TeachPal",
+  "he": "טיץ׳־פאל",
+  "kind": "new",
+  "say": 4,
+  "hear": 0.83,
+  "listens": [
+   0.5,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 5,
+  "character": 2,
+  "free": 3,
+  "total": 2.87,
+  "heard": {
+   "us": "TeachPel",
+   "uk": "TeachPowl",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תתשפאל"
+  }
+ },
+ {
+  "id": "teachtime",
+  "latin": "TeachTime",
+  "he": "טיץ׳־טיים",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.33,
+  "listens": [
+   1.0,
+   1.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 1,
+  "free": 2,
+  "total": 2.82,
+  "heard": {
+   "us": "Teach Time",
+   "uk": "Teach Time",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "תתשטיעים"
+  }
+ },
+ {
+  "id": "lessonaut",
+  "latin": "Lessonaut",
+  "he": "לסונאוט",
+  "kind": "kept",
+  "say": 2,
+  "hear": 1.67,
+  "listens": [
+   0.0,
+   0.0,
+   null,
+   1.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 4,
+  "total": 2.78,
+  "heard": {
+   "us": "LessonAught",
+   "uk": "LesserMort",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "לסונאות"
+  }
+ },
+ {
+  "id": "classclub",
+  "latin": "ClassClub",
+  "he": "קלאס־קלאב",
+  "kind": "new",
+  "say": 3,
+  "hear": 3.75,
+  "listens": [
+   1.0,
+   1.0,
+   1.0,
+   0.0
+  ],
+  "meaning": 3,
+  "character": 2,
+  "free": 2,
+  "total": 2.75,
+  "heard": {
+   "us": "Class Club",
+   "uk": "Class Club",
+   "he_voice_en": "CLASS CLUB",
+   "he_voice_he": "קלסק לעב"
+  }
+ },
+ {
+  "id": "lamda",
+  "latin": "Lamda",
+  "he": "למדה",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   0.5,
+   0.5,
+   0.5,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 2,
+  "free": 1,
+  "total": 2.73,
+  "heard": {
+   "us": "Lambda",
+   "uk": "Lambda",
+   "he_voice_en": "LAMDE",
+   "he_voice_he": "למדה"
+  }
+ },
+ {
+  "id": "highfive",
+  "latin": "HighFive",
+  "he": "הַיי־פייב",
+  "kind": "new",
+  "say": 5,
+  "hear": 0.0,
+  "listens": [
+   0.0,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 2,
+  "character": 4,
+  "free": 1,
+  "total": 2.7,
+  "heard": {
+   "us": "Hi5",
+   "uk": "Hi5",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "-IPF"
+  }
+ },
+ {
+  "id": "lumio",
+  "latin": "Lumio",
+  "he": "לומיו",
+  "kind": "new",
+  "say": 4,
+  "hear": 3.12,
+  "listens": [
+   1.0,
+   1.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 2,
+  "character": 3,
+  "free": 0,
+  "total": 2.67,
+  "heard": {
+   "us": "Lumio",
+   "uk": "Lumio",
+   "he_voice_en": "LU MIUHU",
+   "he_voice_he": "לומיב"
+  }
+ },
+ {
+  "id": "studybee",
+  "latin": "StudyBee",
+  "he": "סטאדי־בי",
+  "kind": "new",
+  "say": 4,
+  "hear": 0.0,
+  "listens": [
+   0.0,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 3,
+  "free": 2,
+  "total": 2.65,
+  "heard": {
+   "us": "Study B",
+   "uk": "Study B",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "סטדיבי"
+  }
+ },
+ {
+  "id": "klasbook",
+  "latin": "KlassBook",
+  "he": "קלאס־בוק",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.25,
+  "listens": [
+   0.5,
+   0.5,
+   0.0,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 2,
+  "total": 2.65,
+  "heard": {
+   "us": "Classbook",
+   "uk": "Classbook",
+   "he_voice_en": "the Classbook",
+   "he_voice_he": "קלסבוק"
+  }
+ },
+ {
+  "id": "aplus",
+  "latin": "APlus",
+  "he": "איי־פלוס",
+  "kind": "new",
+  "say": 4,
+  "hear": 1.67,
+  "listens": [
+   1.0,
+   0.0,
+   null,
+   0.0
+  ],
+  "meaning": 4,
+  "character": 2,
+  "free": 1,
+  "total": 2.58,
+  "heard": {
+   "us": "A-plus",
+   "uk": "A-Class",
+   "he_voice_en": "(model glitch)",
+   "he_voice_he": "עקלוס"
+  }
+ },
+ {
+  "id": "klassiko",
+  "latin": "Klassiko",
+  "he": "קלאסיקו",
+  "kind": "new",
+  "say": 3,
+  "hear": 0.62,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 2.53,
+  "heard": {
+   "us": "Classico",
+   "uk": "Classico",
+   "he_voice_en": "We're going to call him the classical",
+   "he_voice_he": "קלסיקו"
+  }
+ },
+ {
+  "id": "acely",
+  "latin": "Acely",
+  "he": "אייסלי",
+  "kind": "new",
+  "say": 4,
+  "hear": 0.62,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 2,
+  "free": 3,
+  "total": 2.53,
+  "heard": {
+   "us": "Aisley",
+   "uk": "ASLEE",
+   "he_voice_en": "isli",
+   "he_voice_he": "ייסלי"
+  }
+ },
+ {
+  "id": "edoo",
+  "latin": "Edoo",
+  "he": "אדו",
+  "kind": "new",
+  "say": 3,
+  "hear": 1.88,
+  "listens": [
+   0.0,
+   0.0,
+   0.5,
+   1.0
+  ],
+  "meaning": 3,
+  "character": 2,
+  "free": 2,
+  "total": 2.38,
+  "heard": {
+   "us": "a do",
+   "uk": "ADU",
+   "he_voice_en": "idoo",
+   "he_voice_he": "עדו"
+  }
+ },
+ {
+  "id": "owlo",
+  "latin": "Owlo",
+  "he": "אאולו",
+  "kind": "new",
+  "say": 2,
+  "hear": 0.62,
+  "listens": [
+   0.0,
+   0.0,
+   0.0,
+   0.5
+  ],
+  "meaning": 3,
+  "character": 3,
+  "free": 3,
+  "total": 2.27,
+  "heard": {
+   "us": "Aolo",
+   "uk": "Aloe",
+   "he_voice_en": "uluhu",
+   "he_voice_he": "עולו"
+  }
+ }
+]

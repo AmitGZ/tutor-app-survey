@@ -1,0 +1,702 @@
+[
+ {
+  "id": "studly",
+  "latin": "Studly",
+  "he": "סטאדלי",
+  "en_us": "Studly",
+  "en_uk": "Studly",
+  "he_from_latin": "סטאגלי",
+  "en_from_he_voice": "Stagli",
+  "he_from_he": "סטדלי"
+ },
+ {
+  "id": "klasso",
+  "latin": "Klasso",
+  "he": "קלאסו",
+  "en_us": "Classo",
+  "en_uk": "Classo",
+  "he_from_latin": "קלאסו",
+  "en_from_he_voice": "Classo",
+  "he_from_he": "כלסו"
+ },
+ {
+  "id": "lerno",
+  "latin": "Lerno",
+  "he": "לרנו",
+  "en_us": "Lerno",
+  "en_uk": "Lerno",
+  "he_from_latin": "לרנו",
+  "en_from_he_voice": "LERNO",
+  "he_from_he": "לרנו"
+ },
+ {
+  "id": "nerdlo",
+  "latin": "Nerdlo",
+  "he": "נרדלו",
+  "en_us": "Nerdlo",
+  "en_uk": "Nudlow",
+  "he_from_latin": "נרד לו",
+  "en_from_he_voice": "NERDLOW",
+  "he_from_he": "נרדלו"
+ },
+ {
+  "id": "teacho",
+  "latin": "Teacho",
+  "he": "טיצ׳ו",
+  "en_us": "Tcho",
+  "en_uk": "Techo",
+  "he_from_latin": "האפליקציה נקרקטית שהוא",
+  "en_from_he_voice": "the nicole app",
+  "he_from_he": "האפליקציה נקרקטיצ'ו"
+ },
+ {
+  "id": "lessonade",
+  "latin": "Lessonade",
+  "he": "לסונייד",
+  "en_us": "Lesson 8",
+  "en_uk": "Lesson 8",
+  "he_from_latin": "לסנד",
+  "en_from_he_voice": "created for Senade",
+  "he_from_he": "לסונאיד"
+ },
+ {
+  "id": "lessondash",
+  "latin": "LessonDash",
+  "he": "לסון־דאש",
+  "en_us": "Lesson Dash",
+  "en_uk": "lesson-dash",
+  "he_from_latin": "לסנדש",
+  "en_from_he_voice": "Lesson Dush",
+  "he_from_he": "לסון בש"
+ },
+ {
+  "id": "lessonjam",
+  "latin": "LessonJam",
+  "he": "לסון־ג׳אם",
+  "en_us": "lesson jam",
+  "en_uk": "lesson jam",
+  "he_from_latin": "לסנג'ם",
+  "en_from_he_voice": "Lissangem",
+  "he_from_he": "לסונג'ם"
+ },
+ {
+  "id": "teachbee",
+  "latin": "TeachBee",
+  "he": "טיץ׳־בי",
+  "en_us": "TeachBee",
+  "en_uk": "TeachB",
+  "he_from_latin": "האפליקציה נקרטיץ' בי",
+  "en_from_he_voice": "The Anacritic B application",
+  "he_from_he": "האפליקציה נקרקטית V"
+ },
+ {
+  "id": "lessonfox",
+  "latin": "LessonFox",
+  "he": "לסון־פוקס",
+  "en_us": "LessonFox",
+  "en_uk": "LessonFox",
+  "he_from_latin": "לסנפקס",
+  "en_from_he_voice": "created by SunFox",
+  "he_from_he": "לסון פוקס"
+ },
+ {
+  "id": "lessonaut",
+  "latin": "Lessonaut",
+  "he": "לסונאוט",
+  "en_us": "LessonAught",
+  "en_uk": "LesserMort",
+  "he_from_latin": "לסנות",
+  "en_from_he_voice": "Lessons",
+  "he_from_he": "לסונאות"
+ },
+ {
+  "id": "lessonleap",
+  "latin": "LessonLeap",
+  "he": "לסון־ליפ",
+  "en_us": "LessonLeague",
+  "en_uk": "LessonLeap",
+  "he_from_latin": "לסנליפ",
+  "en_from_he_voice": "ListenLip",
+  "he_from_he": "לסון-ליפ"
+ },
+ {
+  "id": "mori",
+  "latin": "Mori",
+  "he": "מורי",
+  "en_us": "Mori",
+  "en_uk": "Mori",
+  "he_from_latin": "מורי",
+  "en_from_he_voice": "Mori",
+  "he_from_he": "מוריי"
+ },
+ {
+  "id": "kito",
+  "latin": "Kito",
+  "he": "קיטו",
+  "en_us": "Keto",
+  "en_uk": "Keto",
+  "he_from_latin": "כאילו",
+  "en_from_he_voice": "KITO",
+  "he_from_he": "קיטו"
+ },
+ {
+  "id": "lamdo",
+  "latin": "Lamdo",
+  "he": "למדו",
+  "en_us": "Lambda",
+  "en_uk": "Lando",
+  "he_from_latin": "למדו",
+  "en_from_he_voice": "Lamdor",
+  "he_from_he": "למדו"
+ },
+ {
+  "id": "klassi",
+  "latin": "Klassi",
+  "he": "קלאסי",
+  "en_us": "Classy",
+  "en_uk": "Classy",
+  "he_from_latin": "קלאסי",
+  "en_from_he_voice": "Classy",
+  "he_from_he": "קלאסי"
+ },
+ {
+  "id": "nerdo",
+  "latin": "Nerdo",
+  "he": "נרדו",
+  "en_us": "Nerddo",
+  "en_uk": "Nerddo",
+  "he_from_latin": "נרדו",
+  "en_from_he_voice": "NERDO",
+  "he_from_he": "נרדו"
+ },
+ {
+  "id": "genio",
+  "latin": "Genio",
+  "he": "ג׳ניו",
+  "en_us": "Genio",
+  "en_uk": "Genio",
+  "he_from_latin": "גיניו",
+  "en_from_he_voice": "Genio",
+  "he_from_he": "דיניו"
+ },
+ {
+  "id": "quillo",
+  "latin": "Quillo",
+  "he": "קווילו",
+  "en_us": "Quillo",
+  "en_uk": "Quillow",
+  "he_from_latin": "כאילו",
+  "en_from_he_voice": "Quilo",
+  "he_from_he": "קבילו"
+ },
+ {
+  "id": "tutti",
+  "latin": "Tutti",
+  "he": "טוטי",
+  "en_us": "2D",
+  "en_uk": "Tutti",
+  "he_from_latin": "תתי",
+  "en_from_he_voice": "TATI",
+  "he_from_he": "אותי"
+ },
+ {
+  "id": "lessa",
+  "latin": "Lessa",
+  "he": "לסה",
+  "en_us": "LESSA",
+  "en_uk": "Lesser",
+  "he_from_latin": "לסה",
+  "en_from_he_voice": "LSE",
+  "he_from_he": "לסה"
+ },
+ {
+  "id": "lerni",
+  "latin": "Lerni",
+  "he": "לרני",
+  "en_us": "Lerni",
+  "en_uk": "Lerny",
+  "he_from_latin": "לרני",
+  "en_from_he_voice": "Cracklerny",
+  "he_from_he": "לרני"
+ },
+ {
+  "id": "studi",
+  "latin": "Studi",
+  "he": "סטודי",
+  "en_us": "Studi",
+  "en_uk": "Studio",
+  "he_from_latin": "סטודי",
+  "en_from_he_voice": "The NICRED study application",
+  "he_from_he": "סטודי"
+ },
+ {
+  "id": "tichi",
+  "latin": "Tichi",
+  "he": "טיצ׳י",
+  "en_us": "TeeChee",
+  "en_uk": "Titchy",
+  "he_from_latin": "האפליקציה נקרקטי",
+  "en_from_he_voice": "The nitty-gritty application",
+  "he_from_he": "האפליקציה נקרטיג'י"
+ },
+ {
+  "id": "bello",
+  "latin": "Bello",
+  "he": "בלו",
+  "en_us": "Bellow",
+  "en_uk": "Bellow",
+  "he_from_latin": "בלו",
+  "en_from_he_voice": "BELLOW",
+  "he_from_he": "בלוק"
+ },
+ {
+  "id": "skuli",
+  "latin": "Skuli",
+  "he": "סקולי",
+  "en_us": "Sculi",
+  "en_uk": "Skilly",
+  "he_from_latin": "סטיולי",
+  "en_from_he_voice": "Scueli",
+  "he_from_he": "סקולי"
+ },
+ {
+  "id": "owlo",
+  "latin": "Owlo",
+  "he": "אאולו",
+  "en_us": "Aolo",
+  "en_uk": "Aloe",
+  "he_from_latin": "ה הולו",
+  "en_from_he_voice": "Auloh",
+  "he_from_he": "ה הולו"
+ },
+ {
+  "id": "edoo",
+  "latin": "Edoo",
+  "he": "אדו",
+  "en_us": "a do",
+  "en_uk": "ADU",
+  "he_from_latin": "עידו",
+  "en_from_he_voice": "ready to go",
+  "he_from_he": "הדו"
+ },
+ {
+  "id": "smarto",
+  "latin": "Smarto",
+  "he": "סמארטו",
+  "en_us": "SMARTO",
+  "en_uk": "SMARTO",
+  "he_from_latin": "סמארטו",
+  "en_from_he_voice": "smart.o",
+  "he_from_he": "סמרתו"
+ },
+ {
+  "id": "tutorino",
+  "latin": "Tutorino",
+  "he": "טוטורינו",
+  "en_us": "Tutorino",
+  "en_uk": "Tutorino",
+  "he_from_latin": "טוטרינו",
+  "en_from_he_voice": "created by Terino",
+  "he_from_he": "תורינו"
+ },
+ {
+  "id": "teachino",
+  "latin": "Teachino",
+  "he": "טיצ׳ינו",
+  "en_us": "Tichino",
+  "en_uk": "teach-in-o",
+  "he_from_latin": "האפליקציה נקרקטית שינו",
+  "en_from_he_voice": "The n-creticino application",
+  "he_from_he": "האפליקציה נקרקטית שינו"
+ },
+ {
+  "id": "lumio",
+  "latin": "Lumio",
+  "he": "לומיו",
+  "en_us": "Lumio",
+  "en_uk": "Lumio",
+  "he_from_latin": "לו מיהו",
+  "en_from_he_voice": "Lumio",
+  "he_from_he": "לומיב"
+ },
+ {
+  "id": "klassiko",
+  "latin": "Klassiko",
+  "he": "קלאסיקו",
+  "en_us": "Classico",
+  "en_uk": "Classico",
+  "he_from_latin": "קלסיקו",
+  "en_from_he_voice": "classical",
+  "he_from_he": "קלסיקו"
+ },
+ {
+  "id": "brainy",
+  "latin": "Brainio",
+  "he": "בריינו",
+  "en_us": "Braineo",
+  "en_uk": "Brainiot",
+  "he_from_latin": "בראיניהו",
+  "en_from_he_voice": "Brainiu",
+  "he_from_he": "וריהנו"
+ },
+ {
+  "id": "pupi",
+  "latin": "Pupo",
+  "he": "פופו",
+  "en_us": "Pupo",
+  "en_uk": "Pupo",
+  "he_from_latin": "טיופו",
+  "en_from_he_voice": "created here",
+  "he_from_he": "פופו"
+ },
+ {
+  "id": "tutoria",
+  "latin": "Tutoria",
+  "he": "טוטוריה",
+  "en_us": "Tutoria",
+  "en_uk": "Tutorial",
+  "he_from_latin": "תוריה",
+  "en_from_he_voice": "Tutorial",
+  "he_from_he": "טוטוריה"
+ },
+ {
+  "id": "lessy",
+  "latin": "Lessy",
+  "he": "לסי",
+  "en_us": "Lessee",
+  "en_uk": "Lessee",
+  "he_from_latin": "לסי",
+  "en_from_he_voice": "SIE",
+  "he_from_he": "לסי"
+ },
+ {
+  "id": "mentora",
+  "latin": "Mentora",
+  "he": "מנטורה",
+  "en_us": "Mentora",
+  "en_uk": "Mentora",
+  "he_from_latin": "מן תורה",
+  "en_from_he_voice": "MinTore",
+  "he_from_he": "מנטורה"
+ },
+ {
+  "id": "lamda",
+  "latin": "Lamda",
+  "he": "למדה",
+  "en_us": "Lambda",
+  "en_uk": "Lambda",
+  "he_from_latin": "למדה",
+  "en_from_he_voice": "Lambda",
+  "he_from_he": "למדה"
+ },
+ {
+  "id": "kitabo",
+  "latin": "Kitabo",
+  "he": "כיתבו",
+  "en_us": "Kitapo",
+  "en_uk": "Kitabo",
+  "he_from_latin": "כתבו",
+  "en_from_he_voice": "KITABO",
+  "he_from_he": "כתבו"
+ },
+ {
+  "id": "lessonpop",
+  "latin": "LessonPop",
+  "he": "לסון־פופ",
+  "en_us": "LessonPop",
+  "en_uk": "LessonPok",
+  "he_from_latin": "לסן פאפ",
+  "en_from_he_voice": "created with SunPAP",
+  "he_from_he": "לסונפופ"
+ },
+ {
+  "id": "teachpeach",
+  "latin": "TeachPeach",
+  "he": "טיץ׳־פיץ׳",
+  "en_us": "TeachPeach",
+  "en_uk": "TeachPage",
+  "he_from_latin": "האפליקציה נקרקטיץ פיץ",
+  "en_from_he_voice": "The Anacryptage Pitch application",
+  "he_from_he": "ית שפיץ"
+ },
+ {
+  "id": "tutorpad",
+  "latin": "TutorPad",
+  "he": "טוטור־פד",
+  "en_us": "TutorPad",
+  "en_uk": "TutorPad",
+  "he_from_latin": "ו תורפד",
+  "en_from_he_voice": "Torped",
+  "he_from_he": "התורפד"
+ },
+ {
+  "id": "lessonpad",
+  "latin": "LessonPad",
+  "he": "לסון־פד",
+  "en_us": "lesson pad",
+  "en_uk": "lesson pad",
+  "he_from_latin": "לסנפד",
+  "en_from_he_voice": "Sunped",
+  "he_from_he": "לסונפד"
+ },
+ {
+  "id": "teachpal",
+  "latin": "TeachPal",
+  "he": "טיץ׳־פאל",
+  "en_us": "TeachPel",
+  "en_uk": "TeachPowl",
+  "he_from_latin": "האפליקציה נקרקטית שפל",
+  "en_from_he_voice": "The CienicRecticPel application",
+  "he_from_he": "האפליקציה נקרקטית שפעל"
+ },
+ {
+  "id": "lessonbell",
+  "latin": "LessonBell",
+  "he": "לסון־בל",
+  "en_us": "lesson bell",
+  "en_uk": "lesson bell",
+  "he_from_latin": "לסנבל",
+  "en_from_he_voice": "created by SunBell",
+  "he_from_he": "לסון בל"
+ },
+ {
+  "id": "tutorbell",
+  "latin": "TutorBell",
+  "he": "טוטור־בל",
+  "en_us": "Tudor Bell",
+  "en_uk": "Tutabelle",
+  "he_from_latin": "תורבל",
+  "en_from_he_voice": "Torbel",
+  "he_from_he": "האפליקציה נקרקטו-תורבל"
+ },
+ {
+  "id": "teachtap",
+  "latin": "TeachTap",
+  "he": "טיץ׳־טאפ",
+  "en_us": "TeachTap",
+  "en_uk": "TeachTac",
+  "he_from_latin": "האפליקציה נקרקטית שטאפ",
+  "en_from_he_voice": "The AnacriticTab application",
+  "he_from_he": "האפליקציה נקרקטית תאף"
+ },
+ {
+  "id": "studybee",
+  "latin": "StudyBee",
+  "he": "סטאדי־בי",
+  "en_us": "Study B",
+  "en_uk": "Study B",
+  "he_from_latin": "סטודיבי",
+  "en_from_he_voice": "StudioDB",
+  "he_from_he": "סטדיבי"
+ },
+ {
+  "id": "pencilpal",
+  "latin": "PencilPal",
+  "he": "פנסיל־פאל",
+  "en_us": "PencilPel",
+  "en_uk": "PencilPowl",
+  "he_from_latin": "פינסילפל",
+  "en_from_he_voice": "PencilPel",
+  "he_from_he": "פנסיל פעל"
+ },
+ {
+  "id": "brainbox",
+  "latin": "BrainBox",
+  "he": "בריין־בוקס",
+  "en_us": "BrainBox",
+  "en_uk": "Brainbox",
+  "he_from_latin": "בריינבקס",
+  "en_from_he_voice": "BrainBucks",
+  "he_from_he": "בריאה אינבוקס"
+ },
+ {
+  "id": "tutorpop",
+  "latin": "TutorPop",
+  "he": "טוטור־פופ",
+  "en_us": "TutorPop",
+  "en_uk": "Tutopop",
+  "he_from_latin": "ו טורפאפ",
+  "en_from_he_voice": "correct to top up",
+  "he_from_he": "האפליקציה נקרקת אותורפופ"
+ },
+ {
+  "id": "classbell",
+  "latin": "ClassBell",
+  "he": "קלאס־בל",
+  "en_us": "Class Bell",
+  "en_uk": "Class Bell",
+  "he_from_latin": "קלאסבל",
+  "en_from_he_voice": "ClassBel",
+  "he_from_he": "כלסבל"
+ },
+ {
+  "id": "highfive",
+  "latin": "HighFive",
+  "he": "הַיי־פייב",
+  "en_us": "Hi5",
+  "en_uk": "Hi5",
+  "he_from_latin": "Hi5",
+  "en_from_he_voice": "i5",
+  "he_from_he": "ה-EPF"
+ },
+ {
+  "id": "brighbell",
+  "latin": "BrightBell",
+  "he": "ברייט־בל",
+  "en_us": "Bright Bell",
+  "en_uk": "BrightBell",
+  "he_from_latin": "בראית בל",
+  "en_from_he_voice": "BrightBell",
+  "he_from_he": "ברתבל"
+ },
+ {
+  "id": "booknook",
+  "latin": "BookNook",
+  "he": "בוק־נוק",
+  "en_us": "Book Nook",
+  "en_uk": "Bookmook",
+  "he_from_latin": "בוקנוק",
+  "en_from_he_voice": "Buknuk",
+  "he_from_he": "בוקנוק"
+ },
+ {
+  "id": "teachtree",
+  "latin": "TeachTree",
+  "he": "טיץ׳־טרי",
+  "en_us": "TeachTree",
+  "en_uk": "Teach Tree",
+  "he_from_latin": "י 4",
+  "en_from_he_voice": "The AniCreative 3 application",
+  "he_from_he": "האפליקציה נקרקטית 4"
+ },
+ {
+  "id": "studystar",
+  "latin": "StudyStar",
+  "he": "סטאדי־סטאר",
+  "en_us": "StudyStar",
+  "en_uk": "StudyStar",
+  "he_from_latin": "סטודיסטר",
+  "en_from_he_voice": "created to distr",
+  "he_from_he": "סטדי-סטאר"
+ },
+ {
+  "id": "classclub",
+  "latin": "ClassClub",
+  "he": "קלאס־קלאב",
+  "en_us": "Class Club",
+  "en_uk": "Class Club",
+  "he_from_latin": "Class Club",
+  "en_from_he_voice": "Class Club",
+  "he_from_he": "קלסקלאב"
+ },
+ {
+  "id": "lessonlab",
+  "latin": "LessonLab",
+  "he": "לסון־לאב",
+  "en_us": "lesson lab",
+  "en_uk": "Lesson Lab",
+  "he_from_latin": "לסן לב",
+  "en_from_he_voice": "LisanLab",
+  "he_from_he": "לסון לאו"
+ },
+ {
+  "id": "teachtime",
+  "latin": "TeachTime",
+  "he": "טיץ׳־טיים",
+  "en_us": "Teach Time",
+  "en_uk": "Teach Time",
+  "he_from_latin": "ית טיים",
+  "en_from_he_voice": "The Anacritic Time application",
+  "he_from_he": "האפליקציה נקרטיץ"
+ },
+ {
+  "id": "tutortot",
+  "latin": "TutorTot",
+  "he": "טוטור־טוט",
+  "en_us": "TutorTot",
+  "en_uk": "TutorTot",
+  "he_from_latin": "תוטורתית",
+  "en_from_he_voice": "created to talk it",
+  "he_from_he": "התורתות"
+ },
+ {
+  "id": "acely",
+  "latin": "Acely",
+  "he": "אייסלי",
+  "en_us": "Aisley",
+  "en_uk": "ASLEE",
+  "he_from_latin": "אשלי",
+  "en_from_he_voice": "ASLEE",
+  "he_from_he": "י אסלי"
+ },
+ {
+  "id": "lessonly",
+  "latin": "Lessonly",
+  "he": "לסונלי",
+  "en_us": "Lessonly",
+  "en_uk": "Lessonly",
+  "he_from_latin": "לסן לי",
+  "en_from_he_voice": "Listenly",
+  "he_from_he": "לסונלי"
+ },
+ {
+  "id": "teachly",
+  "latin": "Teachly",
+  "he": "טיצ׳לי",
+  "en_us": "Teachly",
+  "en_uk": "Teachly",
+  "he_from_latin": "האפליקציה נקרקטית לי",
+  "en_from_he_voice": "critical",
+  "he_from_he": "האפליקציה נקרקטית שלי"
+ },
+ {
+  "id": "klasbook",
+  "latin": "KlassBook",
+  "he": "קלאס־בוק",
+  "en_us": "Classbook",
+  "en_uk": "Classbook",
+  "he_from_latin": "Classbook",
+  "en_from_he_voice": "Classbook",
+  "he_from_he": "קלסבוק"
+ },
+ {
+  "id": "momo",
+  "latin": "Momo",
+  "he": "מומו",
+  "en_us": "Momo",
+  "en_uk": "Momo",
+  "he_from_latin": "ממהו",
+  "en_from_he_voice": "MAMU",
+  "he_from_he": "מומו"
+ },
+ {
+  "id": "tutu",
+  "latin": "Tutu",
+  "he": "טוטו",
+  "en_us": "tutu",
+  "en_uk": "tutu",
+  "he_from_latin": "תוטו",
+  "en_from_he_voice": "Tutu",
+  "he_from_he": "אותו"
+ },
+ {
+  "id": "yallalearn",
+  "latin": "YallaLearn",
+  "he": "יאללה־לרן",
+  "en_us": "Yalla Learn",
+  "en_uk": "Yalla Learn",
+  "he_from_latin": "האפליקציה נקרטיה ללרן",
+  "en_from_he_voice": "the application you create here will learn",
+  "he_from_he": "י עלי ללרן"
+ },
+ {
+  "id": "aplus",
+  "latin": "APlus",
+  "he": "איי־פלוס",
+  "en_us": "A-plus",
+  "en_uk": "A-Class",
+  "he_from_latin": "ה פלס",
+  "en_from_he_voice": "Aplis",
+  "he_from_he": "A-plus"
+ }
+]
