@@ -10,10 +10,10 @@
 
 var RESPONSE_COLUMNS = [
   'received', 'id', 'lang', 'role', 'ref', 'seconds',
-  'students', 'tools', 'features', 'money', 'payMethods', 'price', 'find', 'wants',
+  'students', 'tools', 'hassle', 'features', 'money', 'payMethods', 'price', 'find', 'wants', 'wouldUse', 'extras',
   'suggestion', 'contact'
 ];
-var ANSWER_KEYS = ['students', 'tools', 'features', 'money', 'payMethods', 'price', 'find', 'wants'];
+var ANSWER_KEYS = ['students', 'tools', 'hassle', 'features', 'money', 'payMethods', 'price', 'find', 'wants', 'wouldUse', 'extras'];
 var NAMES_COLUMNS = ['received', 'id', 'lang', 'role', 'ref', 'seconds', 'hardest', 'nameIdea', 'contact'];
 var DUEL_COLUMNS = ['received', 'id', 'lang', 'role', 'left', 'right', 'picked', 'ms'];
 
@@ -38,7 +38,7 @@ function doPost(e) {
       var a = d.answers && typeof d.answers === 'object' ? d.answers : {};
       var row = head.slice();
       ANSWER_KEYS.forEach(function (k) { row.push(Array.isArray(a[k]) ? a[k].slice(0, 12).map(function (x) { return code_(x, 20); }).join(',') : code_(a[k], 20)); });
-      row.push(text_(d.suggestion, 1500), text_(d.contact, 120));
+      row.push(text_(d.suggestion, 500), text_(d.contact, 120));
       responses.appendRow(row);
       return json_({ ok: true });
     }

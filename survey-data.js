@@ -17,24 +17,31 @@ window.SURVEY_DATA = {
   ],
   DUELS: 8,
 
-  // Questions for each role. Answers are saved as these codes, the same in both languages.
+  // Questions for each role, in order. Answers are saved as these codes, the same in both languages.
+  // max: how many can be picked. only: a choice that clears the others. final: quick picks on the last screen.
   QUESTIONS: {
     tutor: [
-      { id: "students", type: "one", opts: ["1to3", "4to10", "11to20", "over20"] },
+      { id: "students", type: "one", opts: ["starting", "1to5", "6to15", "over15"] },
       { id: "tools", type: "multi", opts: ["whatsapp", "calendar", "paper", "spreadsheet", "app", "memory"] },
-      { id: "features", type: "multi", opts: ["schedule", "booking", "students", "history", "homework", "chat", "paid", "request", "receipts"] },
+      { id: "hassle", type: "multi", max: 2, only: "none", opts: ["scheduling", "cancel", "payments", "track", "homework", "newStudents", "none"] },
+      { id: "features", type: "multi", max: 3, opts: ["schedule", "booking", "notes", "homework", "summary", "chat"] },
       { id: "money", type: "one", opts: ["receipts", "track", "none"] },
       { id: "payMethods", type: "multi", opts: ["cash", "bit", "transfer", "card", "other"] },
-      { id: "price", type: "one", opts: ["free", "low", "mid", "high"] }
+      { id: "price", type: "one", opts: ["free", "low", "mid", "high"] },
+      { id: "extras", type: "multi", final: true, opts: ["group", "online", "packages", "cancelPolicy", "prices", "income"] }
     ],
     student: [
-      { id: "find", type: "multi", opts: ["friends", "groups", "site", "school", "none"] },
-      { id: "wants", type: "multi", opts: ["next", "reminders", "homework", "book", "chat", "find"] }
+      { id: "find", type: "multi", only: "none", opts: ["friends", "groups", "site", "school", "none"] },
+      { id: "wants", type: "multi", max: 3, opts: ["next", "reminders", "homework", "book", "chat", "find"] },
+      { id: "wouldUse", type: "one", opts: ["yes", "maybe", "no"] },
+      { id: "extras", type: "multi", final: true, opts: ["notes", "practice", "exams", "whatsapp", "friends"] }
     ],
     parent: [
-      { id: "find", type: "multi", opts: ["friends", "groups", "site", "school", "none"] },
-      { id: "wants", type: "multi", opts: ["schedule", "progress", "homework", "payments", "receipts", "find"] },
-      { id: "payMethods", type: "multi", opts: ["cash", "bit", "transfer", "card", "other"] }
+      { id: "find", type: "multi", only: "none", opts: ["friends", "groups", "site", "school", "none"] },
+      { id: "wants", type: "multi", max: 3, opts: ["schedule", "progress", "homework", "payments", "receipts", "find"] },
+      { id: "payMethods", type: "multi", opts: ["cash", "bit", "transfer", "card", "other"] },
+      { id: "wouldUse", type: "one", opts: ["yes", "maybe", "no"] },
+      { id: "extras", type: "multi", final: true, opts: ["allKids", "payInApp", "ratings", "reschedule", "trial"] }
     ],
     other: []
   },
@@ -45,7 +52,7 @@ window.SURVEY_DATA = {
       back: "חזרה",
       next: "הבא",
       introTitle: "עזרו לנו לבנות את האפליקציה הנכונה",
-      introText: "אנחנו בונים אפליקציה חדשה למורים פרטיים ולתלמידים שלהם. היא עוד לא יצאה, אז עכשיו בדיוק הזמן להגיד לנו מה חשוב לכם.",
+      introText: "אנחנו בונים אפליקציה למורים פרטיים ולתלמידים שלהם. היא עוד לא יצאה, אז עכשיו הזמן להגיד לנו מה חשוב לכם.",
       introListTitle: "הרעיון בקצרה",
       introList: ["לוח שיעורים ותזכורות", "תלמידים, הערות ושיעורי בית במקום אחד", "תלמידים קובעים ומזיזים שיעורים לבד", "מעקב תשלומים, רק למי שרוצה"],
       introMeta: "2 דקות · אנונימי",
@@ -62,21 +69,25 @@ window.SURVEY_DATA = {
       hardSub: "בחרו אחד.",
       allEasy: "כולם קלים",
       multiHint: "אפשר לבחור כמה.",
+      upTo: function (n) { return "עד " + n + "."; },
       q: {
-        students: { t: "כמה תלמידים יש לכם עכשיו?", o: { "1to3": "1–3", "4to10": "4–10", "11to20": "11–20", over20: "יותר מ־20" } },
-        tools: { t: "איך אתם מנהלים היום את השיעורים?", o: { whatsapp: "וואטסאפ", calendar: "יומן בטלפון", paper: "מחברת או יומן נייר", spreadsheet: "אקסל או גוגל שיטס", app: "אפליקציה אחרת", memory: "הכול בראש" } },
-        features: { t: "אם היו בה הדברים האלה, במה הייתם באמת משתמשים?", o: { schedule: "קביעת שיעורים ותזכורות", booking: "תלמידים קובעים לבד בשעות הפנויות שלי", students: "רשימת תלמידים והערות", history: "היסטוריית שיעורים", homework: "שיעורי בית ומטלות", chat: "צ׳אט עם תלמידים והורים", paid: "מעקב מי שילם", request: "בקשת תשלום מתלמיד", receipts: "הפקת קבלות" } },
-        money: { t: "ומה לגבי כסף?", s: "יש מורים שרוצים הכול במקום אחד, ויש שמעדיפים להשאיר את הכסף מחוץ לאפליקציה.", o: { receipts: "שהאפליקציה תעקוב אחרי תשלומים ותפיק קבלות", track: "רק לראות מי שילם ומי עוד לא. קבלות אני מסדר/ת בדרך שלי", none: "בלי ענייני כסף. רק תלמידים ולוח זמנים" } },
-        payMethods: { t: "איך משלמים לכם בדרך כלל?", tParent: "איך אתם משלמים בדרך כלל למורה?", o: { cash: "מזומן", bit: "ביט או פייבוקס", transfer: "העברה בנקאית", card: "כרטיס אשראי", other: "אחרת" } },
-        price: { t: "כמה הייתם משלמים על אפליקציה כזו בחודש?", s: "רק הערכה. היא עוד לא יצאה, אז אין כאן שום התחייבות.", o: { free: "רק אם היא בחינם", low: "עד 20 ₪", mid: "20–40 ₪", high: "יותר מ־40 ₪, אם היא ממש טובה" } },
-        find: { t: "איך מצאתם את המורה הפרטי שלכם?", tParent: "איך מצאתם מורה פרטי לילד/ה?", o: { friends: "המלצה מחברים או מהמשפחה", groups: "קבוצות בפייסבוק או בוואטסאפ", site: "אתר או אפליקציה", school: "דרך בית הספר או האוניברסיטה", none: "אין כרגע מורה פרטי" } },
+        students: { t: "כמה תלמידים יש לכם?", o: { starting: "אני רק מתחיל/ה", "1to5": "1–5", "6to15": "6–15", over15: "יותר מ־15" } },
+        tools: { t: "איך אתם מנהלים את השיעורים היום?", o: { whatsapp: "וואטסאפ", calendar: "יומן בטלפון", paper: "מחברת", spreadsheet: "אקסל או שיטס", app: "אפליקציה אחרת", memory: "הכול בראש" } },
+        hassle: { t: "מה הכי מעיק היום?", o: { scheduling: "תיאום מועדים", cancel: "ביטולים ברגע האחרון", payments: "לרדוף אחרי תשלומים", track: "לזכור מה עשינו עם כל תלמיד", homework: "לשלוח חומרים ושיעורי בית", newStudents: "למצוא תלמידים חדשים", none: "שום דבר, הכול מסודר" } },
+        features: { t: "במה הייתם משתמשים?", o: { schedule: "לוח שיעורים ותזכורות", booking: "תלמידים קובעים לבד בשעות הפנויות", notes: "הערות והיסטוריה לכל תלמיד", homework: "שיעורי בית וחומרים", summary: "סיכום שיעור להורים", chat: "צ׳אט באפליקציה" } },
+        money: { t: "ומה לגבי כסף?", s: "יש מורים שרוצים הכול במקום אחד, ויש שמעדיפים להשאיר את הכסף בחוץ.", o: { receipts: "מעקב תשלומים והפקת קבלות", track: "רק לראות מי שילם", none: "בלי כסף, רק תלמידים ולוח זמנים" } },
+        payMethods: { t: "איך משלמים לכם?", tParent: "איך אתם משלמים למורה?", o: { cash: "מזומן", bit: "ביט או פייבוקס", transfer: "העברה בנקאית", card: "אשראי", other: "אחרת" } },
+        price: { t: "כמה הייתם משלמים על זה בחודש?", s: "רק הערכה, בלי התחייבות.", o: { free: "רק אם זה בחינם", low: "עד 20 ₪", mid: "20–40 ₪", high: "יותר מ־40 ₪" } },
+        find: { t: "איך מצאתם את המורה שלכם?", tParent: "איך מצאתם מורה לילד/ה?", o: { friends: "המלצה של חברים או משפחה", groups: "קבוצות בפייסבוק או בוואטסאפ", site: "אתר או אפליקציה", school: "דרך בית הספר או האוניברסיטה", none: "אין כרגע מורה" } },
         wants: {
           t: "מה הכי יעזור לכם?",
           tParent: "מה הכי יעזור לכם כהורים?",
-          o: { next: "לראות מתי השיעור הבא", reminders: "תזכורות לפני שיעור", homework: "שיעורי בית מהמורה במקום אחד", book: "לקבוע או להזיז שיעור לבד", chat: "לדבר עם המורה באפליקציה", find: "למצוא מורה טוב", schedule: "לראות מתי השיעורים של הילד/ה", progress: "לדעת מה עבר בשיעור", payments: "לראות מה שילמתי ומה נשאר", receipts: "לקבל קבלה על כל תשלום" }
-        }
+          o: { next: "לראות מתי השיעור הבא", reminders: "תזכורת לפני שיעור", homework: "שיעורי בית במקום אחד", book: "לקבוע או להזיז שיעור לבד", chat: "לדבר עם המורה באפליקציה", find: "למצוא מורה טוב", schedule: "לראות מתי יש שיעורים", progress: "לדעת מה עשו בשיעור", payments: "לראות מה שילמתי", receipts: "קבלה על כל תשלום" }
+        },
+        wouldUse: { t: "אם המורה שלכם היה משתמש באפליקציה כזו, הייתם משתמשים בה?", tParent: "אם המורה של הילד/ה היה משתמש באפליקציה כזו, הייתם משתמשים בה?", o: { yes: "כן", maybe: "אולי", no: "לא" } },
+        extras: { t: "עוד משהו שהייתם רוצים? אפשר לסמן", o: { group: "שיעורים קבוצתיים", online: "שיעורים בזום", packages: "חבילות שיעורים", cancelPolicy: "מדיניות ביטולים", prices: "מחיר שונה לכל תלמיד", income: "סיכום הכנסות חודשי", notes: "סיכום אחרי כל שיעור", practice: "תרגול בין השיעורים", exams: "תאריכי מבחנים", whatsapp: "תזכורות בוואטסאפ", friends: "ללמוד עם חברים", allKids: "כל הילדים במקום אחד", payInApp: "לשלם באפליקציה", ratings: "דירוג מורים", reschedule: "לבטל או להזיז בקלות", trial: "שיעור ניסיון" } }
       },
-      finalTitle: "כמעט סיימנו",
+      finalTitle: "ולסיום",
       offerTitle: "תודה! רוצים לעזור עוד דקה?",
       offerAgainTitle: "כבר עניתם על השאלות. תודה!",
       offerText: "לאפליקציה עוד אין שם סופי, ובקרוב נבחר גם עיצוב. רק לבחור בין זוגות, לפי התחושה.",
@@ -85,7 +96,7 @@ window.SURVEY_DATA = {
       namesFinalTitle: "ועוד דבר קטן",
       nameIdea: "יש לכם רעיון לשם? (לא חובה)",
       designContact: "כשהעיצובים יהיו מוכנים, אפשר לשלוח לכם קישור להצבעה? טלפון או מייל (לא חובה)",
-      suggestion: "מה עוד הייתם רוצים באפליקציה כזו? רעיונות, בקשות, הכול הולך. (לא חובה)",
+      suggestion: "או כתבו במשפט אחד (לא חובה)",
       contact: "רוצים לנסות אותה ראשונים, כשתהיה מוכנה? טלפון או מייל (לא חובה)",
       privacy: "התשובות אנונימיות. פרטי קשר נשמרים רק אם כתבתם אותם, ורק כדי לחזור אליכם.",
       send: "שליחה",
@@ -105,7 +116,7 @@ window.SURVEY_DATA = {
       back: "Back",
       next: "Next",
       introTitle: "Help us build the right app",
-      introText: "We're building a new app for private tutors and their students. It isn't out yet, so now is exactly the time to tell us what matters to you.",
+      introText: "We're building an app for private tutors and their students. It isn't out yet, so now's the time to tell us what matters to you.",
       introListTitle: "The idea, in short",
       introList: ["Lesson schedule and reminders", "Students, notes and homework in one place", "Students book and move lessons themselves", "Payment tracking, only if you want it"],
       introMeta: "2 minutes · anonymous",
@@ -122,21 +133,25 @@ window.SURVEY_DATA = {
       hardSub: "Pick one.",
       allEasy: "They're all easy",
       multiHint: "Pick any that apply.",
+      upTo: function (n) { return "Pick up to " + n + "."; },
       q: {
-        students: { t: "How many students do you have right now?", o: { "1to3": "1–3", "4to10": "4–10", "11to20": "11–20", over20: "More than 20" } },
-        tools: { t: "How do you keep track of lessons today?", o: { whatsapp: "WhatsApp", calendar: "Phone calendar", paper: "Paper notebook or diary", spreadsheet: "Excel or Google Sheets", app: "Another app", memory: "All in my head" } },
-        features: { t: "If it had these, which would you actually use?", o: { schedule: "Scheduling and reminders", booking: "Students book my free slots themselves", students: "Student list and notes", history: "Lesson history", homework: "Homework and assignments", chat: "Chat with students and parents", paid: "Tracking who paid", request: "Asking a student to pay", receipts: "Issuing receipts" } },
-        money: { t: "And what about money?", s: "Some tutors want everything in one place; others prefer to keep money out of the app.", o: { receipts: "Track payments and issue receipts for me", track: "Just show who paid and who hasn't. I handle receipts my own way", none: "No money stuff. Just students and schedule" } },
-        payMethods: { t: "How do students usually pay you?", tParent: "How do you usually pay the tutor?", o: { cash: "Cash", bit: "Bit or PayBox", transfer: "Bank transfer", card: "Credit card", other: "Other" } },
-        price: { t: "Would you pay for an app like this? Per month:", s: "Just a rough guess. It isn't out yet, so there's nothing to commit to.", o: { free: "Only if it's free", low: "Up to $5", mid: "$5–10", high: "More than $10, if it's really good" } },
+        students: { t: "How many students do you have?", o: { starting: "I'm just starting", "1to5": "1–5", "6to15": "6–15", over15: "More than 15" } },
+        tools: { t: "How do you manage lessons today?", o: { whatsapp: "WhatsApp", calendar: "Phone calendar", paper: "A notebook", spreadsheet: "Excel or Sheets", app: "Another app", memory: "All in my head" } },
+        hassle: { t: "What's the biggest hassle today?", o: { scheduling: "Finding times that work", cancel: "Last-minute cancellations", payments: "Chasing payments", track: "Remembering what we covered with each student", homework: "Sending materials and homework", newStudents: "Finding new students", none: "Nothing, it's all under control" } },
+        features: { t: "Which would you use?", o: { schedule: "Lesson schedule and reminders", booking: "Students book my free slots themselves", notes: "Notes and history for each student", homework: "Homework and materials", summary: "A lesson summary for parents", chat: "Chat in the app" } },
+        money: { t: "And what about money?", s: "Some tutors want everything in one place; others keep money out of it.", o: { receipts: "Track payments and issue receipts", track: "Just show who paid", none: "No money, just students and schedule" } },
+        payMethods: { t: "How do students pay you?", tParent: "How do you pay the tutor?", o: { cash: "Cash", bit: "Bit or PayBox", transfer: "Bank transfer", card: "Credit card", other: "Other" } },
+        price: { t: "What would you pay for it per month?", s: "Just a guess, no commitment.", o: { free: "Only if it's free", low: "Up to $5", mid: "$5–10", high: "More than $10" } },
         find: { t: "How did you find your tutor?", tParent: "How did you find a tutor for your child?", o: { friends: "Friends or family recommended them", groups: "Facebook or WhatsApp groups", site: "A website or app", school: "Through school or university", none: "No tutor right now" } },
         wants: {
           t: "What would help you most?",
           tParent: "What would help you most as a parent?",
-          o: { next: "Seeing when my next lesson is", reminders: "Reminders before a lesson", homework: "Homework from my tutor in one place", book: "Booking or moving a lesson myself", chat: "Chatting with my tutor in the app", find: "Finding a good tutor", schedule: "Seeing my child's lesson times", progress: "Knowing what was covered in each lesson", payments: "Seeing what I paid and what's left", receipts: "Getting a receipt for every payment" }
-        }
+          o: { next: "Seeing when my next lesson is", reminders: "A reminder before each lesson", homework: "Homework in one place", book: "Booking or moving a lesson myself", chat: "Talking to my tutor in the app", find: "Finding a good tutor", schedule: "Seeing when lessons are", progress: "Knowing what was covered", payments: "Seeing what I paid", receipts: "A receipt for every payment" }
+        },
+        wouldUse: { t: "If your tutor used an app like this, would you use it too?", tParent: "If your child's tutor used an app like this, would you use it too?", o: { yes: "Yes", maybe: "Maybe", no: "No" } },
+        extras: { t: "Anything else you'd want? Tap any", o: { group: "Group lessons", online: "Online lessons (Zoom)", packages: "Lesson packages", cancelPolicy: "A cancellation policy", prices: "A different price per student", income: "A monthly income summary", notes: "Notes after each lesson", practice: "Practice between lessons", exams: "Exam dates", whatsapp: "Reminders on WhatsApp", friends: "Studying with friends", allKids: "All my kids in one place", payInApp: "Paying in the app", ratings: "Tutor ratings", reschedule: "Easy cancelling and moving", trial: "Booking a trial lesson" } }
       },
-      finalTitle: "Almost done",
+      finalTitle: "Last one",
       offerTitle: "Thanks! One more minute?",
       offerAgainTitle: "You've already answered the questions. Thanks!",
       offerText: "The app has no final name yet, and its look comes next. Just pick between pairs, by gut.",
@@ -145,7 +160,7 @@ window.SURVEY_DATA = {
       namesFinalTitle: "One last thing",
       nameIdea: "Got a name idea? (optional)",
       designContact: "When the design options are ready, can we send you a link to vote? Phone or email (optional)",
-      suggestion: "What else would you want in an app like this? Ideas, wishes, anything. (optional)",
+      suggestion: "Or say it in one line (optional)",
       contact: "Want to try it first, when it's ready? Phone or email (optional)",
       privacy: "Answers are anonymous. Contact details are kept only if you write them, and only to get back to you.",
       send: "Send",

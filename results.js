@@ -170,7 +170,8 @@
           var c = answered.filter(function (r) { return list(r[q.id]).indexOf(o) >= 0; }).length;
           return { label: [el("span", { text: text.o[o] })], value: c, valueText: pct(c, answered.length) + "%", tip: c + " of " + answered.length + " " + g[1].toLowerCase() + " (" + pct(c, answered.length) + "%)" + (q.type === "multi" ? ", who could pick several" : "") + "." };
         });
-        section.appendChild(el("h3", { class: "q", text: title + (q.type === "multi" ? " (several)" : "") }));
+        var how = q.max ? " (up to " + q.max + ")" : q.type === "multi" ? " (several)" : "";
+        section.appendChild(el("h3", { class: "q", text: title + how }));
         section.appendChild(answered.length ? barTable(rows) : el("p", { class: "empty", text: "No answers yet." }));
       });
       box.appendChild(section);

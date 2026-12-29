@@ -86,7 +86,7 @@
   function buildSteps() {
     steps = mode === "offerAgain" ? ["offer"] : ["intro", "role"];
     if (mode !== "offerAgain") {
-      (QUESTIONS[S.role] || []).forEach(function (q) { steps.push("q:" + q.id); });
+      (QUESTIONS[S.role] || []).forEach(function (q) { if (!q.final) steps.push("q:" + q.id); });
       steps.push("final", "offer");
     }
     if (S.help) {
@@ -197,7 +197,10 @@
     var q = (QUESTIONS[S.role] || []).filter(function (x) { return x.id === id; })[0];
     var text = t().q[id];
     var title = S.role === "parent" && text.tParent ? text.tParent : text.t;
-    heading(title, text.s || (q.type === "multi" ? t().multiHint : "")).forEach(function (n) { app.appendChild(n); });
+    var hint = text.s || (q.max ? t().upTo(q.max) : q.type === "multi" ? t().multiHint : "");
+    var parts = heading(title, hint);
+    parts.forEach(function (n) { app.appendChild(n); });
+    var subEl = parts[1];
     var opts = q.opts.filter(function (o) { return text.o[o]; });
     if (q.type === "one") {
       app.appendChild(choiceList(opts, function (o) { return text.o[o]; }, function (o) { return S.answers[id] === o; },
@@ -211,17 +214,34 @@
       var chosen = (S.answers[id] || []).slice();
       var next = el("button", { class: "primary", type: "button", text: t().next });
       next.disabled = chosen.length === 0;
-      app.appendChild(choiceList(opts, function (o) { return text.o[o]; }, function (o) { return chosen.indexOf(o) >= 0; },
-        function (o, b) {
-          var k = chosen.indexOf(o);
-          if (k >= 0) chosen.splice(k, 1); else chosen.push(o);
-          b.setAttribute("aria-pressed", k >= 0 ? "false" : "true");
+      var list = choiceList(opts, function (o) { return text.o[o]; }, function (o) { return chosen.indexOf(o) >= 0; },
+        function (o) {
+          if (!toggle(q, chosen, o) && subEl) { subEl.classList.remove("nudge"); void subEl.offsetWidth; subEl.classList.add("nudge"); }
           S.answers[id] = chosen.slice();
-          next.disabled = chosen.length === 0;
-        }, false));
+          sync();
+        }, false);
+      // Show the picks, and dim the rest once the most allowed are picked
+      function sync() {
+        Array.prototype.forEach.call(list.children, function (b, i) { b.setAttribute("aria-pressed", chosen.indexOf(opts[i]) >= 0 ? "true" : "false"); });
+        list.classList.toggle("full", !!q.max && chosen.length >= q.max);
+        next.disabled = chosen.length === 0;
+      }
+      sync();
+      app.appendChild(list);
       next.addEventListener("click", function () { go(1); });
       app.appendChild(next);
     }
+  }
+
+  /** Picks or unpicks `o` among `chosen`, keeping the question's rules. False when the pick is over the limit. */
+  function toggle(q, chosen, o) {
+    var k = chosen.indexOf(o);
+    if (k >= 0) { chosen.splice(k, 1); return true; }
+    if (q.only && o === q.only) { chosen.length = 0; chosen.push(o); return true; }
+    if (q.only) { var j = chosen.indexOf(q.only); if (j >= 0) chosen.splice(j, 1); }
+    if (q.max && chosen.length >= q.max) return false;
+    chosen.push(o);
+    return true;
   }
 
   function field(label, value, multiline, onInput, max) {
@@ -268,7 +288,24 @@
 
   function renderFinal() {
     heading(t().finalTitle).forEach(function (n) { app.appendChild(n); });
-    app.appendChild(field(t().suggestion, S.suggestion, true, function (v) { S.suggestion = v; }, 1500));
+    // Quick picks first, so nobody has to write to say what they want
+    (QUESTIONS[S.role] || []).filter(function (q) { return q.final; }).forEach(function (q) {
+      var text = t().q[q.id];
+      var chosen = (S.answers[q.id] || []).slice();
+      var chips = el("div", { class: "chips small", role: "group", "aria-label": text.t });
+      q.opts.forEach(function (o) {
+        var c = el("button", { class: "chip", type: "button", "aria-pressed": chosen.indexOf(o) >= 0 ? "true" : "false", text: text.o[o] });
+        c.addEventListener("click", function () {
+          toggle(q, chosen, o);
+          S.answers[q.id] = chosen.slice();
+          c.setAttribute("aria-pressed", chosen.indexOf(o) >= 0 ? "true" : "false");
+        });
+        chips.appendChild(c);
+      });
+      app.appendChild(el("p", { class: "label", text: text.t }));
+      app.appendChild(chips);
+    });
+    app.appendChild(field(t().suggestion, S.suggestion, false, function (v) { S.suggestion = v; }, 500));
     if (S.role === "tutor") app.appendChild(field(t().contact, S.contact, false, function (v) { S.contact = v; }, 120));
     app.appendChild(honeypot());
     sendButton(function () {
